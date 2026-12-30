@@ -1,66 +1,48 @@
-<!DOCTYPE html>
-<html>
-<head>
-  <title>Jeet Kumar | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
+body {
+    font-family: Arial , sans-serif;
+    margin: 0;
+    padding: 20px;
+}
 
-<div class="box">
-  <header>
-    <h1>JEET KUMAR &nbsp;|&nbsp; <span>Portfolio</span></h1>
-  </header>
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 20px;
+    flex-wrap: wrap;
+    min-height: 350px;
+}
 
-  <p class="tagline">Web Developer &bull; Student &bull; Technology Enthusiast</p>
+.card {
+    width: 180px;
+    padding: 20px;
+    text-align: center;
+    background-color: white;
+    border: 1px solid #eee;
+    box-shadow: 0 2px 5px #ddd;
+    border-radius: 5px;
+}
 
-  <nav>
-    <a href="#about">HOME</a>
-    <a href="#about">ABOUT</a>
-    <a href="#skills">SKILLS</a>
-    <a href="#projects">PROJECTS</a>
-    <a href="#contact">CONTACT</a>
-  </nav>
+.circle {
+    width: 50px;
+    height: 50px;
+    background-color: #0875d1;
+    color: white;
+    border-radius: 50%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
 
-  <div class="content">
-    <!-- About Me & Skills (PDF जैसा मुख्य कार्ड) -->
-    <section id="about" class="card flex">
-      <!-- PDF जैसा गोल अवतार (बिना किसी बाहरी फोटो के) -->
-      <div class="avatar">
-        <div class="head"></div>
-        <div class="body"></div>
-      </div>
+h3 {
+    font-size: 15px;
+}
 
-      <div>
-        <h2>About Me</h2>
-        <p>Passionate web developer focused on building accessible and responsive digital experiences.</p>
-
-        <h3 id="skills">Technical Skills</h3>
-        <div class="skills">
-          <span style="background:#e46f2c;">HTML5</span>
-          <span style="background:#2979d8;">CSS3</span>
-          <span style="background:#dfb20c;">JavaScript</span>
-          <span style="background:#26a6b5;">React</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects" class="card">
-      <h2>Academic Projects</h2>
-      <p>1. Student Management System &nbsp;|&nbsp; 2. Personal Portfolio Webpage</p>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="card">
-      <h2>Contact Information</h2>
-      <p>Email: jeet@gmail.com &nbsp;|&nbsp; Phone: +91 9876543210</p>
-    </section>
-  </div>
-
-  <footer>© 2026 Jeet Kumar</footer>
-</div>
-
-</body>
-</html>
-
-
+p {
+    font-size: 12px;
+    color: gray;
+    margin: 5px;
+}
