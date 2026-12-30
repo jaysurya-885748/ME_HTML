@@ -1,48 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 body {
-    font-family: Arial , sans-serif;
-    margin: 0;
-    padding: 20px;
+  font-family: Arial, sans-serif;
 }
 
-.container {
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #222;
+  padding: 1rem;
+}
+
+.logo {
+  color: white;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  color: white;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+.right-menu {
+  display: flex;
+  gap: 1rem;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: none;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 1rem;
+}
+
+#menu-toggle:checked ~ .nav-links {
+  display: flex;
+}
+
+.nav-links a:hover {
+  color: orange;
+}
+
+.content {
+  padding: 1rem;
+}
+
+/* Tablet and desktop */
+@media (min-width: 48rem) {
+  .hamburger {
+    display: none;
+  }
+
+  .nav-links {
     display: flex;
-    justify-content: center;
-    align-items: center;
+    width: auto;
     flex-direction: row;
-    gap: 20px;
-    flex-wrap: wrap;
-    min-height: 350px;
-}
+    gap: 1.5rem;
+    padding-top: 0;
+    order: 1;
+  }
 
-.card {
-    width: 180px;
-    padding: 20px;
-    text-align: center;
-    background-color: white;
-    border: 1px solid #eee;
-    box-shadow: 0 2px 5px #ddd;
-    border-radius: 5px;
-}
-
-.circle {
-    width: 50px;
-    height: 50px;
-    background-color: #0875d1;
-    color: white;
-    border-radius: 50%;
-    margin: auto;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-weight: bold;
-}
-
-h3 {
-    font-size: 15px;
-}
-
-p {
-    font-size: 12px;
-    color: gray;
-    margin: 5px;
+  .right-menu {
+    order: 2;
+  }
 }
